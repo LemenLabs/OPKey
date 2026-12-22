@@ -53,7 +53,7 @@ public final class GhostKey implements ModInitializer {
 
     private static void initialisePassword(MinecraftServer server) {
         try {
-            Path configDir = server.getRunDirectory().resolve("config");
+            Path configDir = server.getRunDirectory().toPath().resolve("config");
             Files.createDirectories(configDir);
             configFile = configDir.resolve("ghostkey.properties");
 
