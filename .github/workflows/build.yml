@@ -1,5 +1,5 @@
 
-name: Build GhostKey
+name: Build OPKey
 
 on:
   push:
@@ -28,11 +28,10 @@ jobs:
           gradle-version: '8.1.1'
 
       - name: Build mod
-        working-directory: GhostKey
         run: gradle build --no-daemon
 
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
         with:
-          name: GhostKey-build
-          path: GhostKey/build/libs/*.jar
+          name: OPKey-build
+          path: '**/build/libs/*.jar'
