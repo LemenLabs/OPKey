@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "id": "ghostkey",
+  "id": "opkey",
   "version": "${version}",
-  "name": "GhostKey",
-  "description": "Password-authenticated operator access for server owners who intentionally enable it.",
-  "authors": ["GhostKey"],
+  "name": "OPKey",
+  "description": "Server-side password-authenticated operator access.",
+  "authors": ["LemenLabs"],
   "license": "MIT",
   "environment": "server",
   "entrypoints": {

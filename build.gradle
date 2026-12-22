@@ -3,11 +3,11 @@ plugins {
     id 'maven-publish'
 }
 
-group = 'com.ghostkey'
-version = '1.0.0'
+group = 'com.opkey'
+version = '1.0.1'
 
 base {
-    archivesName = 'ghostkey'
+    archivesName = 'opkey'
 }
 
 repositories {
