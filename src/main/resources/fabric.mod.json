@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostkey",
+  "version": "${version}",
+  "name": "GhostKey",
+  "description": "Password-authenticated operator access for server owners who intentionally enable it.",
+  "authors": ["GhostKey"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.ghostkey.GhostKey"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.19.2",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
